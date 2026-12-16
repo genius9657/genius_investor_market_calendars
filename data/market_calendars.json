@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:22:12.080603+00:00",
+  "generatedAt": "2026-12-16T12:28:19.667157+00:00",
   "range": {
-    "start": "2026-10-31",
-    "end": "2028-12-14"
+    "start": "2026-11-01",
+    "end": "2028-12-15"
   },
   "source": "apptastic-software/trading-calendar",
   "markets": {
