@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:42:39.180044+00:00",
+  "generatedAt": "2026-12-26T07:19:46.613522+00:00",
   "range": {
-    "start": "2026-11-10",
-    "end": "2028-12-24"
+    "start": "2026-11-11",
+    "end": "2028-12-25"
   },
   "source": "apptastic-software/trading-calendar",
   "markets": {
@@ -160,6 +160,12 @@
           "eventName": "Black Friday",
           "tradingHour": "09:30-13:00",
           "isEarlyClose": true
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -344,6 +350,12 @@
         {
           "atDate": "2028-10-09",
           "eventName": "Hangul Proclamation Day",
+          "tradingHour": "",
+          "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
           "tradingHour": "",
           "isEarlyClose": false
         }
@@ -688,6 +700,12 @@
           "eventName": "Christmas Eve",
           "tradingHour": "08:00-12:30",
           "isEarlyClose": true
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -886,6 +904,12 @@
           "eventName": "Double Ninth Festival",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1024,6 +1048,12 @@
           "eventName": "Canadian Thanksgiving",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1108,6 +1138,12 @@
           "eventName": "Labour Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1120,12 +1156,6 @@
       "mic": "XBOM",
       "timezone": "Asia/Kolkata",
       "data": [
-        {
-          "atDate": "2026-11-10",
-          "eventName": "Govardhan Puja",
-          "tradingHour": "",
-          "isEarlyClose": false
-        },
         {
           "atDate": "2026-11-24",
           "eventName": "Guru Nanak's Birthday",
@@ -1323,6 +1353,12 @@
           "eventName": "Taiwan Restoration Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Constitution Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1393,6 +1429,12 @@
         {
           "atDate": "2028-05-01",
           "eventName": "Labour Day",
+          "tradingHour": "",
+          "isEarlyClose": false
+        },
+        {
+          "atDate": "2028-12-25",
+          "eventName": "Christmas",
           "tradingHour": "",
           "isEarlyClose": false
         }
