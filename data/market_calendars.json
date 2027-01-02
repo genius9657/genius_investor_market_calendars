@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:27:50.824314+00:00",
+  "generatedAt": "2027-01-02T07:47:13.828234+00:00",
   "range": {
-    "start": "2026-11-17",
-    "end": "2028-12-31"
+    "start": "2026-11-18",
+    "end": "2029-01-01"
   },
   "source": "apptastic-software/trading-calendar",
   "markets": {
@@ -164,6 +164,12 @@
         {
           "atDate": "2028-12-25",
           "eventName": "Christmas",
+          "tradingHour": "",
+          "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
           "tradingHour": "",
           "isEarlyClose": false
         }
@@ -362,6 +368,12 @@
         {
           "atDate": "2028-12-29",
           "eventName": "End of Year Holiday",
+          "tradingHour": "",
+          "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
           "tradingHour": "",
           "isEarlyClose": false
         }
@@ -574,6 +586,12 @@
           "eventName": "Labor Thanksgiving Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -724,6 +742,12 @@
           "eventName": "New Year's Eve",
           "tradingHour": "08:00-12:30",
           "isEarlyClose": true
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -934,6 +958,12 @@
           "eventName": "Boxing Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1084,6 +1114,12 @@
           "eventName": "Boxing Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1186,6 +1222,12 @@
           "eventName": "Last Working Day of Year Early Close",
           "tradingHour": "09:00-14:00",
           "isEarlyClose": true
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1401,6 +1443,12 @@
           "eventName": "Constitution Day",
           "tradingHour": "",
           "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
+          "tradingHour": "",
+          "isEarlyClose": false
         }
       ]
     },
@@ -1483,6 +1531,12 @@
         {
           "atDate": "2028-12-26",
           "eventName": "Boxing Day",
+          "tradingHour": "",
+          "isEarlyClose": false
+        },
+        {
+          "atDate": "2029-01-01",
+          "eventName": "New Year's Day",
           "tradingHour": "",
           "isEarlyClose": false
         }
